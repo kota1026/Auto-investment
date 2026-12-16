@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T01:56:21.102534+00:00",
+  "generated_at": "2026-12-16T16:43:41.337773+00:00",
   "spec_version": "v0.3",
   "mode": "real",
   "seed": 7,
@@ -9,12 +9,12 @@
     "data": "real",
     "period_days": 90.0,
     "capital_base_usd": 2000.0,
-    "n_trades": 13,
-    "total_pnl_usd": -49.05,
-    "total_return_pct": -2.453,
-    "annualised_return_pct": -9.581,
-    "sharpe_annualised": -14.02,
-    "max_drawdown_pct": 2.66
+    "n_trades": 21,
+    "total_pnl_usd": -111.38,
+    "total_return_pct": -5.569,
+    "annualised_return_pct": -20.735,
+    "sharpe_annualised": -223.75,
+    "max_drawdown_pct": 5.57
   },
   "S2": {
     "strategy": "S2_yield_router",
@@ -87,8 +87,8 @@
         "S3": 10.0,
         "cash": 20.0
       },
-      "expected_apr_pct": 6.71,
-      "expected_pnl_usd_per_year": 671.0,
+      "expected_apr_pct": 4.48,
+      "expected_pnl_usd_per_year": 448.0,
       "rationale": "Heavier yield base; small S3 sleeve until real-data Sharpe lands."
     },
     "Balanced_25_50_15_10": {
@@ -98,8 +98,8 @@
         "S3": 15.0,
         "cash": 10.0
       },
-      "expected_apr_pct": 6.64,
-      "expected_pnl_usd_per_year": 664.0,
+      "expected_apr_pct": 3.85,
+      "expected_pnl_usd_per_year": 385.0,
       "rationale": "Hits the 25% Hyperliquid cap; reasonable S3 exposure."
     },
     "Aggressive_25_50_25_0": {
@@ -109,8 +109,8 @@
         "S3": 25.0,
         "cash": 0.0
       },
-      "expected_apr_pct": 7.47,
-      "expected_pnl_usd_per_year": 747.0,
+      "expected_apr_pct": 4.68,
+      "expected_pnl_usd_per_year": 468.0,
       "rationale": "Max all sleeves; no cash buffer (depends on DeFi liquidity)."
     }
   }
