@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T12:00:57.329945+00:00",
+  "generated_at": "2026-12-19T11:31:23.951720+00:00",
   "spec_version": "v0.3",
   "mode": "real",
   "seed": 7,
@@ -9,12 +9,12 @@
     "data": "real",
     "period_days": 90.0,
     "capital_base_usd": 2000.0,
-    "n_trades": 17,
-    "total_pnl_usd": -81.38,
-    "total_return_pct": -4.069,
-    "annualised_return_pct": -15.505,
-    "sharpe_annualised": -33.04,
-    "max_drawdown_pct": 4.21
+    "n_trades": 13,
+    "total_pnl_usd": -53.43,
+    "total_return_pct": -2.671,
+    "annualised_return_pct": -10.4,
+    "sharpe_annualised": -17.88,
+    "max_drawdown_pct": 2.81
   },
   "S2": {
     "strategy": "S2_yield_router",
@@ -48,31 +48,31 @@
     "n_alerts": 13,
     "alerts": [
       {
-        "ts": "2026-08-10T00:00:00+00:00",
+        "ts": "2026-08-11T00:00:00+00:00",
         "symbol": "SPACEX",
         "delta_prob": 0.059,
         "current_mark": 80.59
       },
       {
-        "ts": "2026-08-13T00:00:00+00:00",
+        "ts": "2026-08-14T00:00:00+00:00",
         "symbol": "SPACEX",
         "delta_prob": 0.054,
         "current_mark": 80.58
       },
       {
-        "ts": "2026-08-16T00:00:00+00:00",
+        "ts": "2026-08-17T00:00:00+00:00",
         "symbol": "SPACEX",
         "delta_prob": 0.07,
         "current_mark": 83.52
       },
       {
-        "ts": "2026-08-19T00:00:00+00:00",
+        "ts": "2026-08-20T00:00:00+00:00",
         "symbol": "SPACEX",
         "delta_prob": 0.084,
         "current_mark": 88.68
       },
       {
-        "ts": "2026-08-22T00:00:00+00:00",
+        "ts": "2026-08-23T00:00:00+00:00",
         "symbol": "SPACEX",
         "delta_prob": 0.055,
         "current_mark": 87.41
@@ -87,8 +87,8 @@
         "S3": 10.0,
         "cash": 20.0
       },
-      "expected_apr_pct": 5.52,
-      "expected_pnl_usd_per_year": 552.0,
+      "expected_apr_pct": 6.54,
+      "expected_pnl_usd_per_year": 654.0,
       "rationale": "Heavier yield base; small S3 sleeve until real-data Sharpe lands."
     },
     "Balanced_25_50_15_10": {
@@ -98,8 +98,8 @@
         "S3": 15.0,
         "cash": 10.0
       },
-      "expected_apr_pct": 5.16,
-      "expected_pnl_usd_per_year": 516.0,
+      "expected_apr_pct": 6.44,
+      "expected_pnl_usd_per_year": 644.0,
       "rationale": "Hits the 25% Hyperliquid cap; reasonable S3 exposure."
     },
     "Aggressive_25_50_25_0": {
@@ -109,8 +109,8 @@
         "S3": 25.0,
         "cash": 0.0
       },
-      "expected_apr_pct": 5.99,
-      "expected_pnl_usd_per_year": 599.0,
+      "expected_apr_pct": 7.26,
+      "expected_pnl_usd_per_year": 726.0,
       "rationale": "Max all sleeves; no cash buffer (depends on DeFi liquidity)."
     }
   }
